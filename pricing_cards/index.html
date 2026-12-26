@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Planify | Pricing Plans</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header"><a class="logo" href="#"><span class="logo-mark">P</span> planify</a><span class="header-note">Plans that grow with you</span></header>
+  <main class="pricing-section">
+    <div class="intro">
+      <p class="eyebrow">SIMPLE, TRANSPARENT PRICING</p>
+      <h1>Choose the plan that<br><span>works for you.</span></h1>
+      <p class="subtitle">Start small, scale confidently. Every plan includes the essentials to help your team do its best work.</p>
+      <div class="billing-control" aria-label="Choose billing cycle">
+        <span id="monthlyLabel" class="billing-label active">Monthly</span>
+        <button class="toggle" id="billingToggle" type="button" role="switch" aria-checked="false" aria-label="Switch to yearly billing"><span class="toggle-knob"></span></button>
+        <span id="yearlyLabel" class="billing-label">Yearly</span><span class="save-pill">Save 20%</span>
+      </div>
+    </div>
+    <section class="pricing-grid" aria-label="Pricing plans">
+      <article class="pricing-card">
+        <div class="plan-icon starter-icon">✦</div><h2>Starter</h2><p class="plan-description">Everything you need to get started.</p>
+        <div class="price-row"><span class="currency">$</span><span class="price" data-monthly="9" data-yearly="7">9</span><span class="period">/ user / month</span></div>
+        <p class="billing-caption" data-monthly-caption="Billed monthly" data-yearly-caption="Billed yearly at $84 per user">Billed monthly</p>
+        <a class="plan-button button-light" href="mailto:hello@example.com?subject=Starter%20Plan">Get started</a>
+        <div class="feature-heading">WHAT'S INCLUDED</div>
+        <ul class="features"><li>✓ &nbsp;Up to 3 projects</li><li>✓ &nbsp;Basic analytics</li><li>✓ &nbsp;1 GB secure storage</li><li>✓ &nbsp;Email support</li><li>✓ &nbsp;Community access</li></ul>
+      </article>
+      <article class="pricing-card popular-card">
+        <div class="ribbon">MOST POPULAR</div><div class="plan-icon pro-icon">✧</div><h2>Pro</h2><p class="plan-description">More power for growing teams.</p>
+        <div class="price-row"><span class="currency">$</span><span class="price" data-monthly="19" data-yearly="15">19</span><span class="period">/ user / month</span></div>
+        <p class="billing-caption" data-monthly-caption="Billed monthly" data-yearly-caption="Billed yearly at $180 per user">Billed monthly</p>
+        <a class="plan-button button-primary" href="mailto:hello@example.com?subject=Pro%20Plan">Choose Pro</a>
+        <div class="feature-heading">EVERYTHING IN STARTER, PLUS</div>
+        <ul class="features"><li>✓ &nbsp;Unlimited projects</li><li>✓ &nbsp;Advanced analytics</li><li>✓ &nbsp;20 GB secure storage</li><li>✓ &nbsp;Priority support</li><li>✓ &nbsp;Team collaboration</li></ul>
+      </article>
+      <article class="pricing-card">
+        <div class="ribbon value-ribbon">BEST VALUE</div><div class="plan-icon team-icon">⌘</div><h2>Team</h2><p class="plan-description">Advanced tools for ambitious teams.</p>
+        <div class="price-row"><span class="currency">$</span><span class="price" data-monthly="29" data-yearly="23">29</span><span class="period">/ user / month</span></div>
+        <p class="billing-caption" data-monthly-caption="Billed monthly" data-yearly-caption="Billed yearly at $276 per user">Billed monthly</p>
+        <a class="plan-button button-light" href="mailto:hello@example.com?subject=Team%20Plan">Talk to us</a>
+        <div class="feature-heading">EVERYTHING IN PRO, PLUS</div>
+        <ul class="features"><li>✓ &nbsp;Unlimited team members</li><li>✓ &nbsp;Custom reports</li><li>✓ &nbsp;100 GB secure storage</li><li>✓ &nbsp;Dedicated support</li><li>✓ &nbsp;Advanced permissions</li></ul>
+      </article>
+    </section>
+    <p class="footnote">All prices are illustrative. No credit card required to explore the plans.</p>
+  </main>
+  <footer class="site-footer">© 2026 Planify. Built for teams that make things happen.</footer>
+  <script src="script.js"></script>
+</body>
+</html>
